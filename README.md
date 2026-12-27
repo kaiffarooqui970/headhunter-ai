@@ -110,6 +110,3 @@ The example in the file asks if a piece of news is good or bad for a company. Th
 - [AgentRec](https://doi.org/10.1145/3773078.3831880) tests about a dozen candidates.
 - [Model Hubs and Beyond](https://arxiv.org/abs/2503.15222) compared 500 models that rate opinions, using answers from people. It also found that popular models are not always the good ones.
 
-## Who made it
-
-Kaif Ahmed Farooqui set the goal and made this project with the AI model Claude. Claude wrote the code, the exam questions and this page.
