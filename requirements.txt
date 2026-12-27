@@ -1,0 +1,11 @@
+# tested with torch 2.16 and transformers 5.27
+torch
+transformers
+huggingface_hub
+datasets
+numpy
+scipy
+scikit-learn
+pandas
+matplotlib
+nbformat
