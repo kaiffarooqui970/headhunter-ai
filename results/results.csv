@@ -1,0 +1,26 @@
+job,new_questions,who,model,right_on_new_questions,right_on_old_public_questions,downloads
+spam,150,hired by the agent,kenbaker-gif/Email_Spam_Classifier,93.3,98.9,339
+spam,150,most downloaded,mrm8488/bert-tiny-finetuned-sms-spam-detection,50.0,93.3,3423779
+spam,150,best of the five most downloaded,mshenoda/roberta-spam,93.3,99.4,1053860
+spam,150,frontier model's pick from memory,mrm8488/bert-tiny-finetuned-sms-spam-detection,50.0,93.3,3423779
+spam,150,team of three,,96.0,99.7,
+news,148,hired by the agent,MhoOmm/News_Classifier_Model,95.3,91.1,95
+news,148,most downloaded,ilsilfverskiold/classify-news-category-iptc,64.9,60.6,952553
+news,148,best of the five most downloaded,textattack/bert-base-uncased-ag-news,93.9,90.3,475621
+news,148,frontier model's pick from memory,textattack/bert-base-uncased-ag-news,93.9,90.3,475621
+news,148,team of three,,98.0,91.4,
+german reviews,150,hired by the agent,clapAI/roberta-base-multilingual-sentiment,92.7,91.9,33127
+german reviews,150,most downloaded,lxyuan/distilbert-base-multilingual-cased-sentiments-student,62.7,76.4,82567788
+german reviews,150,best of the five most downloaded,cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual,87.3,88.6,12127557
+german reviews,150,frontier model's pick from memory,oliverguhr/german-sentiment-bert,67.3,62.2,13161548
+german reviews,150,team of three,,94.7,95.0,
+emotion,162,hired by the agent,AsifZaman1912/kotodama-emotion,85.8,91.4,121
+emotion,162,most downloaded,SamLowe/roberta-base-go_emotions,67.9,51.1,107154412
+emotion,162,best of the five most downloaded,bhadresh-savani/distilbert-base-uncased-emotion,60.5,89.4,17968937
+emotion,162,frontier model's pick from memory,bhadresh-savani/distilbert-base-uncased-emotion,60.5,89.4,17968937
+emotion,162,team of three,,86.4,93.1,
+english reviews,150,hired by the agent,JosefGoldstein/modernBERT-base-AIvsKaren-sentiment,89.3,86.4,245
+english reviews,150,most downloaded,distilbert/distilbert-base-uncased-finetuned-sst-2-english,72.0,90.6,412008559
+english reviews,150,best of the five most downloaded,distilbert/distilbert-base-uncased-finetuned-sst-2-english,72.0,90.6,412008559
+english reviews,150,frontier model's pick from memory,distilbert/distilbert-base-uncased-finetuned-sst-2-english,72.0,90.6,412008559
+english reviews,150,team of three,,87.3,90.3,
